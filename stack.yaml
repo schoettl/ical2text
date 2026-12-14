@@ -8,7 +8,7 @@
 # A snapshot resolver dictates the compiler version and the set of packages
 # to be used for project dependencies. For example:
 #
-resolver: lts-22.44
+resolver: lts-24.70
   # crashes with lts-21.11 -> GHC9.4.6 (2023-10-30): *** stack smashing detected ***
 #
 #
@@ -68,3 +68,5 @@ nix:
 #
 # Allow a newer minor version of GHC than the snapshot specifies
 # compiler-check: newer-minor
+
+allow-newer: true
